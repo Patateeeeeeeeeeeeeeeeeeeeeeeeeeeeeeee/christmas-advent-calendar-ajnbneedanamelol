@@ -15,7 +15,7 @@ YEAR = 2026
 # TEMPORARY PREVIEW MODE
 # True = every door is unlocked for testing
 # False = normal calendar dates are used
-PREVIEW_MODE = True
+PREVIEW_MODE = False
 
 # Port used locally.
 # When we put this online, the hosting service can provide its
