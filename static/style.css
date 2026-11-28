@@ -18,12 +18,8 @@ body {
 
     color: #fff;
 
-    background:
-        #641d27
-        center center
-        / cover
-        fixed
-        no-repeat;
+    background-color: #641d27;
+
 }
 
 body::before {
